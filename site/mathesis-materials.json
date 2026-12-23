@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25523760-sharp-rounding-and-even-prefixes-extending-ma-and-zhang-s-correction-of-kim/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25523760-sharp-rounding-and-even-prefixes-extending-ma-and-zhang-s-correction-of-kim/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25523760-sharp-rounding-and-even-prefixes-extending-ma-and-zhang-s-correction-of-kim",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25523760-sharp-rounding-and-even-prefixes-extending-ma-and-zhang-s-correction-of-kim/",
+  "slides": [],
+  "version": 3,
+  "visualizations": [],
+  "work": "kim-stolarsky-eventual-q-prefix-conjecture"
+}

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70940,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "af5f9aa44847bd2f1675c06f3ac7b837a807dda24f9cbafbbc6179cbb19f1df1",
+      "sha256": "af5f9aa44847bd2f1675c06f3ac7b837a807dda24f9cbafbbc6179cbb19f1df1"
+    },
+    "source": {
+      "bytes": 7845,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "facf184db4331883d9b16dc12e595a74c2ac4d2b1adc79f35051a9c4840d1a38",
+      "sha256": "facf184db4331883d9b16dc12e595a74c2ac4d2b1adc79f35051a9c4840d1a38"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Ma and Zhang’s correction (23 November 2026, Theorem 1, doi:10.5281/zenodo.24485545) of Kim and Stolarsky’s continued fraction conjecture (Integers 26, A98, Remark 3, p. 6) by bounding complete quotients on both sides of four. For the third odd polynomial the fourth digit is floor((6m+128)/35) for every multiple of four above 40,736, and the bound is sharp. For 4 | m and m ≥ 10^6, reflection gives explicit prefixes for both even cubic terms.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "421806efbc64ae57be75f35f051c07e8327d8b36",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/421806efbc64ae57be75f35f051c07e8327d8b36/D5/S1/Depth/ContinuedFractions/KimStolarskyQPrefixRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70940,
+      "sha256": "af5f9aa44847bd2f1675c06f3ac7b837a807dda24f9cbafbbc6179cbb19f1df1",
+      "url": "/api/v1/collected-papers/kim-stolarsky-eventual-q-prefix-conjecture/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T11:16:38.026332640Z",
+    "record": "kim-stolarsky-eventual-q-prefix-conjecture",
+    "repository_name": "10.5281-zenodo.25523760-sharp-rounding-and-even-prefixes-extending-ma-and-zhang-s-correction-of-kim",
+    "source": {
+      "bytes": 7845,
+      "sha256": "facf184db4331883d9b16dc12e595a74c2ac4d2b1adc79f35051a9c4840d1a38",
+      "url": "/api/v1/collected-papers/kim-stolarsky-eventual-q-prefix-conjecture/files/source?version=3"
+    },
+    "title": "Sharp rounding and even prefixes extending Ma and Zhang's correction of Kim and Stolarsky's three-prefix conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T11:16:38.026332640Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "kim-stolarsky-eventual-q-prefix-conjecture"
+  }
+}

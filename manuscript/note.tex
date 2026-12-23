@@ -1,0 +1,295 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp rounding and even prefixes extending Ma and Zhang's correction of Kim and Stolarsky's three-prefix conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Continued fractions near four; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sharp rounding and even prefixes extending\\
+Ma and Zhang's correction of Kim and Stolarsky's\\
+three-prefix conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend Ma and Zhang's correction (23 November 2026, Theorem~1
+of \cite{MZ}) of Kim and Stolarsky's continued fraction conjecture
+(\emph{Integers} 26, A98, Remark~3, p.~6) by bounding complete
+quotients on both sides of four.
+For the third odd polynomial the fourth digit is
+$\lfloor(6m+128)/35\rfloor$ for every multiple of four above $40\,736$,
+and the bound is sharp. For $4\mid m$ and $m\ge10^6$, reflection gives
+explicit prefixes for both even cubic terms.
+\end{abstract}
+
+\section{What changes away from powers of ten?}
+Kim and Stolarsky relate three polynomials by $L=R+Q$.
+The negative of a root of each tends to four. For the odd case the
+fourth digit for $Q$ is known along $m=10^{4n+2}$. Extending it to
+all multiples of four requires tracking the last time a short interval
+for the complete quotient straddles an integer.
+
+Write $T_j=j(j+1)/2$. In \cite[Theorem~1, (7), p.~5]{KS} the odd terms are
+\[
+\begin{aligned}
+ L_{m+1,o}(x)&=(m+1)^2(2m+1)^2+T_m^2(12x+6x^2+x^3)+x^3,\\
+ R_{m+1,o}(x)&=(T_{2m+1}+(1+T_m)x)^2,\\
+ Q_m(x)&=x\sum_{j=0}^m(4j+1+jx)((j+1)(j-2)+j^2x)-x^2+x^3 .
+\end{aligned}
+\]
+The expansion of $L$ is \cite[(9), p.~7]{KS}. For $m=10^{4n+2}$,
+$n\ge1$, the authors write ``For large $n$, we conjecture the following''
+\cite[Remark~3, p.~6]{KS} (also \cite[Remark~4, p.~6]{pre}).
+Their prefixes for the negatives of the roots near $-4$ are
+\begin{equation}\label{printed}
+\begin{aligned}
+ L&:\ [4;3m/4,3,4,1,(9m-92)/404,\ldots],\\
+ R&:\ [4;m/2+2,\lfloor m/7\rfloor-1,\ldots],\\
+ Q&:\ [4;3m/4,3,\lceil(6m+100)/35\rceil,\ldots].
+\end{aligned}
+\end{equation}
+Here $3m/4=75\cdot10^{4n}$. We count the integer part as digit one,
+take successive floors and invert each nonzero remainder. A real last
+entry $w>1$ represents the entire tail, with next digit $\lfloor w\rfloor$.
+
+Ma and Zhang \cite[Theorem~1, (5), p.~2, and Corollary~3, p.~3]{MZ}
+proved the $L$ prediction, the odd ordering and the three odd ratio limits.
+They corrected the $R,Q$ predictions, which fail precisely for $n\equiv2\pmod3$.
+Their $Q$ bounds start at $10^6$, and their table \cite[p.~5]{MZ} leaves
+the even cubics untreated.
+\newpage
+\section{The last exception for the odd third term}
+\begin{theorem}\label{main}
+For $4\mid m$ and $m\ge40\,000$, there is exactly one root $-y_m$ of
+$Q_m=L_{m+1,o}-R_{m+1,o}$ of Section~1 below $-4$. We have $y_m\to4$ and
+\[
+ y_m=[4;3m/4,3,w_m],\qquad
+ \frac{6m+128}{35}<w_m<\frac{6m+130}{35}.
+\]
+For $m>40\,736$ the fourth digit is $\lfloor(6m+128)/35\rfloor$.
+At $m=40\,736$ it is one larger.
+\end{theorem}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Write $s=m(m+1)$. The third column of \cite[(9), p.~7]{KS} gives
+$4Q_m(-y)=-y F_m(y)$, where
+\[
+ F_m(y)=(s^2+4)y^2-(5s^2-4s-4)y+4(m+1)(m+2)(m^2-2m-1).
+\]
+Indeed the coefficients of $1,x,x^2$ in four times the sum defining $Q_m$ are the constant
+term above, $5s^2-4s$ and $s^2$, respectively, by summing powers up to
+$j^3$. We have $F_m(4)=-4m^3-8m^2-12m+72<0$ and
+$F'_m(4)=3s^2+4s+36>0$. Thus $F_m$ increases strictly on $[4,\infty)$
+and has a unique zero there.
+
+To find its digits, substitute a variable tail. Expanding as in \cite[(10), p.~3]{MZ} gives
+\[
+ E(w)=[4;3m/4,3,w]=4+\frac{12w+4}{D(w)},\qquad
+ D(w)=(9m+4)w+3m .
+\]
+Here $E'(w)=-16/D(w)^2$ for $w>1$. Thus increasing the tail decreases
+$F_m(E(w))$. For $u_c=(6m+c)/35$ put
+\[
+ H_c=\frac{35^2}{8}D(u_c)^2 F_m(E(u_c)).
+\]
+To see the cancellation, set $d=35D(u_c)$ and $h=35(12u_c+4)$.
+Then $8H_c=F_m(4)d^2+F'_m(4)dh+(s^2+4)h^2$.
+The terms above degree four cancel, leaving leading coefficient
+$27074-210c$ in $H_c$. Its sign changes between $128$ and $129$.
+The first two rows below recover \cite[(14)--(15), p.~3]{MZ} with the opposite sign. The third lets us follow the tail across the transition.
+\[
+\begin{array}{c@{\qquad}rrrrr}
+\toprule
+ c&m^4&m^3&m^2&m&1\\\midrule
+128&194&653633&16055337&21789398&7625288\\
+129&-16&653056&16271648&22105200&7740512\\
+130&-226&652409&16489397&22423270&7856600\\
+\bottomrule
+\end{array}
+\]
+For $m\ge40\,000$ the last three terms in each row, divided by $m^3$,
+sum to less than $414$, since
+$16500000/m+22500000/m^2+8000000/m^3<414$.
+Hence $H_{128}>0>H_{130}$. Continuity and strict monotonicity give a
+unique $w_m$ between these tails with $E(w_m)=y_m$.
+Reading back the fraction is valid since $3m/4$ is integral and $w_m>1$.
+Also $0<y_m-4<4/(3m)$.
+
+The interval $(u_{128},u_{130})$ contains an integer only if
+$35\mid6m+129$, in which case that integer is $u_{129}$.
+Together with $4\mid m$ this means $m\equiv136\pmod{140}$.
+The consecutive such values around the transition are $40\,736$ and
+$40\,876$. At the former $653056-16m>0$, so $H_{129}>0$ and
+$w_m>u_{129}$. From the latter onward $653056-16m+414<0$,
+so $w_m<u_{129}$. This proves both rounding assertions.
+\end{proof}
+
+For $m=10^{4n+2}$, $n\ge1$, multiplying by $10^4\equiv25\pmod{35}$
+cycles the residues of $m$ through $15,25,30$. Write $6m+100=35k+r$,
+$0\le r<35$. In that order $r=15,5,0$. The predicted increment over
+$k$ is $1,1,0$, whereas $\lfloor(r+28)/35\rfloor$ gives $1,0,0$.
+As in \cite[Theorem~1, p.~2]{MZ}, the $Q$ line of \eqref{printed} fails for every $n=3t+2$, $t\ge0$.
+No other root can supply it, since any such prefix forces $y>4$.
+The ratio of the second to the fourth digit still tends to $35/8$.
+
+\newpage
+\section{Two cubic terms on both sides of four}
+The closing sentence of \cite[Remark~3]{KS} mentions similar phenomena
+for even termination without specifying digits. The substitution
+$p=-m-1$ turns the odd polynomials with parameter $p$ into the even
+ones with parameter $m$ \cite[Theorem~1, (8), p.~5]{KS}. Indeed
+$T_p=T_m$, $(p+1)(2p+1)=m(2m+1)$, and $Q=L-R$.
+We use polynomial continuation in $p$ throughout.
+
+\begin{theorem}\label{both}
+Let $4\mid m$ and $m\ge10^6$. Each of $L_{m+1,o},Q_m$ and their
+reflections $L_{m,e},L_{m,e}-R_{m,e}$ has a unique root in $(-5,-3)$.
+Their negatives $y_L,y_Q,e_L,e_Q$, respectively, tend to four. With $a=3m/4$,
+\[
+\begin{aligned}
+ y_L&=[4;a,3,4,1,\lfloor(9m+295)/404\rfloor,\ldots],\\
+ e_L&=[3;1,a-1,2,3,2,\lfloor(9m-792)/404\rfloor,\ldots],\\
+ e_Q&=[3;1,a-1,2,2,2,\lfloor(6m-368)/560\rfloor,\ldots].
+\end{aligned}
+\]
+\end{theorem}
+\begin{proof}
+For $p=m,-m-1$ write $s=p(p+1)$ and $G_p(y)=L_{p+1,o}(-y)$.
+Then $G'_p(y)=-3(s/2)^2(y-2)^2-3y^2<0$.
+Also $F'_p(3)=s^2+4s+28>0$, so $F_p$ increases for $y\ge3$.
+In rational identities only, brackets with signed entries mean formal
+nested fractions. For $p=-m-1$ the rows $128,129$ on page~2 have
+opposite signs, positive and negative respectively, since after division
+by $p^4$ the lower terms have absolute sum less than $1$.
+Thus a tail $w$ with
+\[
+ (6p+128)/35<w<(6p+129)/35
+\]
+gives a zero of $F_p$ at $[4;3p/4,3,w]$. The denominator $D$ with
+$m$ replaced by $p$ stays positive on this interval.
+
+For $L$ we need a finer interval than \cite[(11)--(12), p.~3]{MZ}.
+At $j=387,388$ put $v_j=(9p-92+j)/404$. Direct substitution gives
+\[
+ [4;3p/4,3,4,1,v_j]=\frac{108p^2+(2916+12j)p+2101+9j}
+ {27p^2+(720+3j)p+289+5j/4}=\frac{N}{B}.
+\]
+The denominator is positive at both ends and linear in $j$. The polynomial
+\[
+ 4B^3G_p(N/B)=4(p+1)^2(2p+1)^2B^3
+ -s^2N(12B^2-6NB+N^2)-4N^3
+\]
+has degree six. Expanding gives leading pairs $(-5103,-346543866)$ and
+$(3078,-345946536)$ respectively. The other five coefficients are each
+below $5\cdot10^{12}$ in absolute value. After division by $p^6$ all
+terms except the leading one contribute at most
+$347+5\cdot10^{12}/(|p|^2-|p|)<353$ in magnitude.
+Hence a tail $v_{387}<v<v_{388}$ gives a zero of $G_p$.
+For $p=m$ these bounds immediately give the stated $y_L$ since
+the numerators are consecutive integers.
+
+For $p=-m-1$, expanding both sides gives
+\[
+\begin{aligned}
+ [4;3p/4,3,w]&=[3;1,a-1,2,2,2,(-w-7)/16],\\
+ [4;3p/4,3,4,1,v]&=[3;1,a-1,2,3,2,-v-5/4].
+\end{aligned}
+\]
+The last entries lie respectively between $(6m-368)/560$ and
+$(6m-367)/560$, and between $(9m-792)/404$ and $(9m-791)/404$.
+Both exceed one and neither interval contains an integer. The ordinary
+fractions now show the asserted ranges and limits, and the derivative
+signs give uniqueness.
+\end{proof}
+
+\newpage
+\section{Ordering and the conjectured digits}
+\begin{corollary}
+Let $4\mid m$ and $m\ge10^6$. For $X=L,R,Q$ let $y_X,e_X$ be the
+negatives of the roots in $(-5,-3)$ of the odd and even terms $X$,
+respectively, with $Q=L-R$. Then
+\[
+ 3<e_R<e_Q<e_L<4<y_Q<y_L<y_R.
+\]
+In the order $L,R,Q$, the ratios of digit two to digits six, three and
+four, respectively, tend to $101/3,7/2,35/8$ for odd termination.
+For even termination the ratios of digit three to digits seven, six and
+seven, respectively, tend to $101/3,14,70$.
+\end{corollary}
+\begin{proof}
+The odd ordering and limits are due to Ma and Zhang
+\cite[Theorem~1, (5), p.~2, and Corollary~3, p.~3]{MZ}.
+We extend them to even termination using the reflected cubic prefixes.
+Division for the squares \cite[Theorem~2, p.~2, and Corollary~4, p.~4]{MZ} gives
+\[
+ y_R=[4;m/2+2,(m-3)/7],\qquad
+ e_R=[3;1,m/2-3,1,1,(m-10)/28].
+\]
+Indeed these evaluate to $2(m+1)(2m+1)/(m^2+m+2)$ and
+$2m(2m+1)/(m^2+m+2)$. Comparing the first differing digit places
+$y_R$ above both odd cubic values and $e_R$ below both even ones.
+In each case $L=R+Q$ makes $L$ strictly positive at the root of $Q$,
+since the square is nonzero there. As $G_p$ decreases, the negative
+of the $L$ root exceeds that of the $Q$ root. Dividing the linear
+coefficients of the growing entries gives the limits.
+\end{proof}
+
+For the decimal sequence, $10^4\equiv1\pmod{101}$ makes
+$(9m-92)/404=((15\cdot10^{2n})^2-23)/101$ integral. Adding $387/404$
+leaves its floor unchanged, proving the $L$ line of \eqref{printed}.
+The residues $m\bmod7$ cycle through $1,4,2$, so the printed $R$
+digit is one too small exactly when $n\equiv2\pmod3$. This recovers
+\cite[Theorem~1]{MZ}.
+
+\paragraph{A separate question.}
+The distance between two multiple zeros in \cite[p.~4]{KS} is
+unbounded, as proved in \cite[Corollary~5]{MZ}. Indeed substituting
+$b=2/(k+1)$ into the first identity following the question and clearing
+denominators gives, for every positive integer $k$,
+\[
+ \sum_{j=1}^m(k+1-2j)(k+1-2(k+1)j+2j^2)=-m^2(m-k)^2 .
+\]
+
+\paragraph{Formal scope.}
+The Lean theorem \href{https://github.com/the-omega-institute/trureturing/blob/421806efbc64ae57be75f35f051c07e8327d8b36/D5/S1/Depth/ContinuedFractions/KimStolarskyQPrefixRefutation.lean}{\nolinkurl{KimStolarskyQPrefixRefutation.result}}
+excludes an eventual root sequence satisfying the $Q$ line of \eqref{printed}.
+The companion \href{https://github.com/the-omega-institute/trureturing/blob/421806efbc64ae57be75f35f051c07e8327d8b36/D5/S1/Depth/ContinuedFractions/KimStolarskyEventualPrefixRefutation.lean}{\nolinkurl{KimStolarskyEventualPrefixRefutation.result}}
+refutes the conjunction via $R$. The quantitative bounds, corrected digits, even prefixes,
+order, limits and spacing argument have written proofs.
+The accompanying \texttt{check.py} verifies polynomial identities
+and tests the cubic bounds at $1\le n\le30$.
+
+\begin{thebibliography}{9}
+\bibitem{MZ} H. Ma and W. Zhang,
+\emph{Correction of Kim--Stolarsky's eventual three-prefix conjecture},
+version 2, 23 November 2026.
+\href{https://doi.org/10.5281/zenodo.24485545}{doi:10.5281/zenodo.24485545}.
+\bibitem{KS} S.-H. Kim and K. B. Stolarsky,
+\emph{A Balanced Three or More-Term Generalization of Nicomachus' Identity},
+Integers \textbf{26} (2026), A98, 1--12.
+\href{https://doi.org/10.5281/zenodo.21678529}{doi:10.5281/zenodo.21678529}.
+\bibitem{pre} S.-H. Kim and K. B. Stolarsky,
+\emph{A Balanced Three-term Generalization of Nicomachus' Identity},
+\href{https://arxiv.org/abs/2511.15133v1}{arXiv:2511.15133v1} (2025).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+

@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:kim-stolarsky-eventual-q-prefix-conjecture:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "421806efbc64ae57be75f35f051c07e8327d8b36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/421806efbc64ae57be75f35f051c07e8327d8b36/D5/S1/Depth/ContinuedFractions/KimStolarskyQPrefixRefutation.lean"
+      },
+      "lineage": "collected:kim-stolarsky-eventual-q-prefix-conjecture:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kim-stolarsky-eventual-q-prefix-conjecture",
+      "scope": "in_scope",
+      "statement": "For $4\\mid m$ and $m\\ge40\\,000$, there is exactly one root $-y_m$ of\n$Q_m=L_{m+1,o}-R_{m+1,o}$ of Section~1 below $-4$. We have $y_m\\to4$ and\n\\[\n y_m=[4;3m/4,3,w_m],\\qquad\n \\frac{6m+128}{35}<w_m<\\frac{6m+130}{35}.\n\\]\nFor $m>40\\,736$ the fourth digit is $\\lfloor(6m+128)/35\\rfloor$.\nAt $m=40\\,736$ it is one larger.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp rounding and even prefixes extending Ma and Zhang's correction of Kim and Stolarsky's three-prefix conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "kim-stolarsky-eventual-q-prefix-conjecture"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:kim-stolarsky-eventual-q-prefix-conjecture:3:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "421806efbc64ae57be75f35f051c07e8327d8b36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/421806efbc64ae57be75f35f051c07e8327d8b36/D5/S1/Depth/ContinuedFractions/KimStolarskyQPrefixRefutation.lean"
+      },
+      "lineage": "collected:kim-stolarsky-eventual-q-prefix-conjecture:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kim-stolarsky-eventual-q-prefix-conjecture",
+      "scope": "in_scope",
+      "statement": "Let $4\\mid m$ and $m\\ge10^6$. Each of $L_{m+1,o},Q_m$ and their\nreflections $L_{m,e},L_{m,e}-R_{m,e}$ has a unique root in $(-5,-3)$.\nTheir negatives $y_L,y_Q,e_L,e_Q$, respectively, tend to four. With $a=3m/4$,\n\\[\n\\begin{aligned}\n y_L&=[4;a,3,4,1,\\lfloor(9m+295)/404\\rfloor,\\ldots],\\\\\n e_L&=[3;1,a-1,2,3,2,\\lfloor(9m-792)/404\\rfloor,\\ldots],\\\\\n e_Q&=[3;1,a-1,2,2,2,\\lfloor(6m-368)/560\\rfloor,\\ldots].\n\\end{aligned}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp rounding and even prefixes extending Ma and Zhang's correction of Kim and Stolarsky's three-prefix conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "kim-stolarsky-eventual-q-prefix-conjecture"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:kim-stolarsky-eventual-q-prefix-conjecture:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "421806efbc64ae57be75f35f051c07e8327d8b36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/421806efbc64ae57be75f35f051c07e8327d8b36/D5/S1/Depth/ContinuedFractions/KimStolarskyQPrefixRefutation.lean"
+      },
+      "lineage": "collected:kim-stolarsky-eventual-q-prefix-conjecture:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kim-stolarsky-eventual-q-prefix-conjecture",
+      "scope": "in_scope",
+      "statement": "Let $4\\mid m$ and $m\\ge10^6$. For $X=L,R,Q$ let $y_X,e_X$ be the\nnegatives of the roots in $(-5,-3)$ of the odd and even terms $X$,\nrespectively, with $Q=L-R$. Then\n\\[\n 3<e_R<e_Q<e_L<4<y_Q<y_L<y_R.\n\\]\nIn the order $L,R,Q$, the ratios of digit two to digits six, three and\nfour, respectively, tend to $101/3,7/2,35/8$ for odd termination.\nFor even termination the ratios of digit three to digits seven, six and\nseven, respectively, tend to $101/3,14,70$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp rounding and even prefixes extending Ma and Zhang's correction of Kim and Stolarsky's three-prefix conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "kim-stolarsky-eventual-q-prefix-conjecture"
+    }
+  ]
+}
